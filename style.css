@@ -1,0 +1,117 @@
+@font-face {
+    font-family: vantonir;
+    src: url("/albuscorvus/portfolio/Vantonir-Font/vantonir.ttf") format('opentype');
+}
+
+
+
+
+h1{
+    font-family: vantonir;
+    font-size: 8rem;
+    color: aliceblue; 
+    padding: 0.5em;
+    border: 3px ;
+    border-color: white;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 200px;
+    text-shadow: 2px 3px 5px pink;
+   
+}
+
+.about{
+    word-spacing: 2px;
+    float: right;
+    
+}
+
+
+h3{
+    font-family: vantonir;
+    color: rgb(219, 143, 1);
+}
+body{
+    font-size: 22px;
+    /* background-color: #20373b; */
+    /* color: #ffc64f; */
+    /* background-color:#084463; */
+    /* color: #c3e7f1; */
+
+    /* light mode */
+    background-color: #F5F5F5;
+    color: #452039;
+
+
+    /* dark mode  */
+
+    background-color: #452039;
+    color: #F5F5F5;
+    margin: 5%;
+    font-family: monospace;
+    text-align: justify;
+     background-image: url(images/bg\ \(Edited\).jpg);
+    background-position: center;
+    background-size: cover;
+
+    
+}
+
+.contentarea{
+    margin: 2rem;
+    border: 2px  ;
+    border-color: orange;
+
+
+}
+
+
+
+.pfp{
+   border: 2px white solid;
+   border-radius: 50%;
+   height: 300px;
+   width: 300px;
+
+   
+}
+
+.box{
+
+    border: 2px solid aliceblue;
+    border-radius: 10px;
+    width: 130px;
+    height: 100px;
+    padding: 30px;
+    content-visibility: auto;
+    text-overflow: ellipsis;
+    text-spacing-trim:trim-start;
+
+}
+
+.layout{
+    display: flex;
+    justify-self: auto;
+    align-content: center;
+    flex-wrap: wrap;
+    margin: 50px;
+}
+
+
+
+
+/* inheritance 
+*{} - its the whole thing one changes , other changes toooo 
+importance 
+
+# - its the most importance 
+.class - its important not more then specific 
+element such as p1{};
+
+*/
+
+/* 
+margin : its space outside border 
+border : its the line inbetween margin and padding 
+padding : its the space between content and border 
+*/
